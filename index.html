@@ -8,18 +8,51 @@
     </head>
 
     <body>
-        <!-- prompt for name -->
-            <!--if it's Ryan/Oleg prompt an explosion countdown-->
-            <!--otherwise, store it usin mongoose (?) whatever-->
 
-        <!-- prompt for age -->
-            <!--store it-->
+        <!--Header part-->
+        <header class="header-container">
+            <!--malupitang header na nakalagay "Epal na Website ni Rei"-->
+            <h1>Epal na Website ni Rei</h1>
+        </header>
 
-        <!--prompt for favorite food-->
-            <!--if answer is YOGURT, prompt an explosion countdown-->
-            <!--otherwise, store-->
+        <div class="form-container">
+            <form id="victimForm">
 
-        <!--get results button-->
+            <!-- prompt for name -->
+            <div class="form-name">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter yo name" required>
+                <!--if it's Ryan/Oleg prompt an explosion countdown-->
+                <!--otherwise, store it usin mongoose (?) whatever-->
+            </div>
+            
+            <!-- prompt for age -->
+            <div class="form-age">
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age" placeholder="Enter yo age" required>
+                <!--store it-->
+            </div>
+
+            <!-- prompt for bday -->
+            <div class="form-age">
+                <label for="birthday">Spawn Day:</label>
+                <input type="date" id="bday" name="bday" required>
+                <!--store it-->
+            </div>
+
+            <!--prompt for favorite food-->
+            <div class="form-food">
+                <label for="food">Food:</label>
+                <input type="text" id="food" name="food" placeholder="Enter yo fav food" required>
+                <!--if answer is YOGURT, prompt an explosion countdown-->
+                <!--otherwise, store-->
+            </div>
+
+            </form>
+
+            <!--get results button-->
+            <button type="submit">Ipasarch</button>
+        </div>
         
     </body>
 </html>
